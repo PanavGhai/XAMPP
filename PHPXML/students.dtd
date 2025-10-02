@@ -1,0 +1,10 @@
+<!ELEMENT students (student*)>
+<!ELEMENT student (enrollment_number, name, subjects)>
+<!ELEMENT enrollment_number (#PCDATA)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT subjects (subject1, subject2, subject3, subject4, subject5)>
+<!ELEMENT subject1 (#PCDATA)>
+<!ELEMENT subject2 (#PCDATA)>
+<!ELEMENT subject3 (#PCDATA)>
+<!ELEMENT subject4 (#PCDATA)>
+<!ELEMENT subject5 (#PCDATA)>
